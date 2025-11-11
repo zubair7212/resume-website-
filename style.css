@@ -1,0 +1,159 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: lightgray;
+}
+.main{
+    height: 100%;
+    width: 99%;
+    display: flex;
+    gap: 10px;
+    padding: 10px 30px;
+    
+}
+
+.left{
+    width: 30%;
+    height: 1150px;
+    background-color: white;
+}
+
+.right{
+    width: 70%;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    /* height: 750px; */
+    /* background-color: white; */
+}
+.left img{
+    width: 100%;
+    height: 320px;
+    position: relative;
+}
+.ayyan{
+    position: absolute;
+    margin-top: -70px;
+    margin-left: 10px;
+    color: black;
+}
+
+.contact ul li{
+    margin-left: 10px;
+}
+.left hr{
+    margin-top: 10px;
+    width: 90%;
+    margin-left: 30px;
+    background-color: rgba(0, 0, 0, 0.5);
+    
+}
+
+.outter{
+    width: 90%;
+    height: 15px;
+    background-color: whitesmoke;
+    margin-left: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+
+}
+.inner1{
+    width: 85%;
+    height:15px;
+    background-color: rgba(56, 182, 56, 0.747);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.inner2{
+    width: 75%;
+    height:15px;
+    background-color: rgba(56, 182, 56, 0.747);
+    border-radius: 20px;
+    text-align: center;
+}
+.inner3{
+    width: 65%;
+    height:15px;
+    background-color: rgba(56, 182, 56, 0.747);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.inner4{
+    width: 55%;
+    height:15px;
+    background-color: rgba(56, 182, 56, 0.747);
+    border-radius: 20px;
+    text-align: center;
+}
+
+h3{
+    margin-left: 10px;
+}
+
+.snow{
+    padding: 20px 0px;
+    margin-top: -10px;
+}
+.icon{
+    color: rgb(16, 129, 16);
+}
+
+.work{
+     margin-left: 20px; 
+    font-size: 2rem;
+
+}
+
+.work1{
+    margin-top: 20px;
+   
+}
+
+.bag{
+    font-size: 2rem;
+    color: rgb(16, 129, 16); 
+}
+
+.part{
+    margin-left: 30px;
+}
+.current{
+    background-color:rgb(16, 129, 16); 
+    width: 90px;
+    height: 20px;
+    padding: 3px 5px;
+    color: white;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
+
+.rhr{
+    width: 95%;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.upper{
+    height: 580px;
+    background-color:white;
+}
+
+.lower{
+    background-color: white;
+    height: 560px;
+}
+
+.icons{
+  color:   rgb(16, 129, 16);  
+}
+
+ul li{
+    list-style-type: none;
+}
